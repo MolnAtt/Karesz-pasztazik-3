@@ -55,7 +55,7 @@ namespace Karesz
 			}
 
 
-			Robot karesz = new Robot("Karesz", 0, 0, 0, 0, 0, r.Next(1, 30), r.Next(1, 40), r.Next(4), false, false);
+			Robot karesz = new Robot("Karesz", 0, 0, 0, 0, 0, r.Next(1, 40), r.Next(1, 30), r.Next(4), false, false);
 			//Betölt(betöltendő_pálya);
 			Frissít();
 
